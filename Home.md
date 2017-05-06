@@ -1,25 +1,25 @@
 # Return Value / Immutability
 
 ## modify the current frame
-add
-rename
+* add
+* rename
 
 ## return a new frame
-where
-groupby
+* where
+* groupby
 
 ## return something else
 
 ### a reduction
-count
-min
-max
-sum
-mean
-reduce
+* count
+* min
+* max
+* sum
+* mean
+* reduce
 
 ### meta (information about the frame)
-distinct
-columns
+* distinct
+* columns
 
 # Descendant Invariant
